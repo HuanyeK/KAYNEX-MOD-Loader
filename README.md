@@ -6,9 +6,9 @@ English · [简体中文](README.zh-CN.md)　|　[Website](https://kaynex.club/)
 
 Follow the scene from a simple building with a red sphere to a textured platform above the water. The last two images show the model from the camera view and at character height.
 
-This release contains screenshots and notes only. It includes no loader binary, game files or private runtime source. The screenshots show a single scene with multiple parts. Independent loading of several separate assets has not been verified.
+**[Download the Windows x64 offline plugin preview](https://github.com/HuanyeK/KAYNEX-MOD-Loader/releases/tag/loader-preview-1)** · Requires a compatible ASI host and a complete authorized resource set. No host, game, native templates or game data included. The standalone binary has not been tested in-game.
 
-On a PC with a compatible runtime already installed, the author built a ramp in Studio 3.0. A character walked up the slope and a car stopped against its vertical end. A vehicle jump was not tested.
+The screenshots and test below used a different, integrated runtime. Automatic placement after restart remains unconfirmed. On a PC with a compatible runtime already installed, the author built a ramp in Studio 3.0. A character walked up the slope and a car stopped against its vertical end. A vehicle jump was not tested.
 
 > [!NOTE]
 > **Demo image quality** The author's dedicated graphics card failed, so this demo was recorded using only integrated AMD graphics at a reduced rendering resolution. Some model surfaces appear dark and fine texture details are hard to see. The screenshots demonstrate in-game model loading. Image quality may differ on other hardware.
