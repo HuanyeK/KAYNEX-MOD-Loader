@@ -8,6 +8,8 @@ Follow the scene from a simple building with a red sphere to a textured platform
 
 This release contains screenshots and notes only. It includes no loader binary, game files or private runtime source. The screenshots show a single scene with multiple parts. Independent loading of several separate assets has not been verified.
 
+On a PC with a compatible runtime already installed, the author built a ramp in Studio 3.0. A character walked up the slope and a car stopped against its vertical end. A vehicle jump was not tested.
+
 > [!NOTE]
 > **Demo image quality** The author's dedicated graphics card failed, so this demo was recorded using only integrated AMD graphics at a reduced rendering resolution. Some model surfaces appear dark and fine texture details are hard to see. The screenshots demonstrate in-game model loading. Image quality may differ on other hardware.
 
